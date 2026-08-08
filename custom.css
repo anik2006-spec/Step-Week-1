@@ -1,0 +1,23 @@
+/* VS Code custom background */
+
+.monaco-workbench .part.editor {
+    background-image: url("C:/Users/paula/OneDrive/Documents/Pictures/Screenshots/your-image.jpg") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Make the editor transparent */
+.monaco-editor,
+.monaco-editor-background {
+    background: transparent !important;
+}
+
+/* Dark transparent layer for readability */
+.monaco-workbench .part.editor::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    pointer-events: none;
+}
